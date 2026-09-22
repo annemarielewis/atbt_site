@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# ---- Unused media -----------------------------------------------------
+# The site only loads the "_web"-suffixed / optimized files below through
+# its HTML, CSS, and JS. Everything ignored here is either a full-resolution
+# master, a duplicate leftover folder, or a file that was swapped out /
+# removed from the page at some point and never deleted from disk. None of
+# it is referenced anywhere in the site's code, so it doesn't need to be
+# in the repo.
+
+# Full-resolution claymation masters (media/claymation/ holds the web-sized
+# versions actually used on claymation.html)
+/claymation/
+
+# Root-level duplicate folders — media/reviews/ and media/news/ hold the
+# versions actually referenced by reviews.html and news.html
+/reviews/
+/news/
+
+# Empty leftover folder
+/live_action/
+
+# Full-resolution video masters (the "_web" versions alongside these are
+# what's actually embedded in the pages)
+media/about.mp4
+media/about_page.mp4
+media/about_page_web.mp4
+media/cinematography_reel.mp4
+media/atbtsite_cin_reel.mp4
+media/banner.mp4
+
+# Unreferenced/orphaned individual files
+media/oscars.png
+media/set1.png
+media/set2.png
+media/5stars.png
+media/news/deadline4.jpg
+media/reviews/review1.jpg

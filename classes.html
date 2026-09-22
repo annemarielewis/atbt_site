@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classes | Ripple House</title>
+<meta name="description" content="Ripple House classes — out of session, stay tuned.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<!-- Favicon — cropped/downsized from the existing ripple-rings mark in
+     media/logo.png (see .mission-glow/.mission-rings, the same motif used
+     throughout the site), not a new graphic. -->
+<link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="media/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="media/favicon-180.png">
+<link rel="shortcut icon" href="media/favicon.ico">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- No .intro-pending on this page's <body> — same as about.html/screenplays.html/
+     live-action.html, that class/timeline only applies to the homepage's
+     freeze-frame hero. This page has no hero, so the nav is visible
+     immediately. -->
+
+<!-- ============================= NAV ============================= -->
+<nav class="site-nav">
+  <div class="container">
+    <a href="index.html" class="brand-lockup">
+      <img src="media/poster.png" alt="" class="brand-logo">
+      <span class="brand">All the Beautiful Things</span>
+    </a>
+    <div class="nav-controls">
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="classes.html">Classes</a></li>
+        <li class="has-submenu">
+          <a class="nav-parent" role="button" tabindex="0" aria-haspopup="true">
+            Accolades
+            <span class="submenu-caret" aria-hidden="true"></span>
+          </a>
+          <ul class="submenu">
+            <li><a href="news.html">In the News</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-submenu">
+          <a class="nav-parent" role="button" tabindex="0" aria-haspopup="true">
+            Film Elements
+            <span class="submenu-caret" aria-hidden="true"></span>
+          </a>
+          <ul class="submenu">
+            <li><a href="claymation.html">Claymation</a></li>
+            <li><a href="live-action.html">Live Action</a></li>
+            <li><a href="screenplays.html">Screenplay</a></li>
+            <li><a href="music.html">Music</a></li>
+            <li><a href="podcasts.html">Podcasts</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================= CLASSES =============================
+     A full-height "moment" hero — see "CLASSES page" in css/style.css.
+     The pink ripple is the exact .mission-glow/.mission-rings markup
+     reused verbatim from the homepage MISSION section (same classes, same
+     @keyframes mission-ripple), recentered and sized up behind the
+     message via the .classes-hero scoping rules in style.css. The Mission
+     section below is the page's second (and, for now, only other) piece
+     of content. -->
+<section class="classes-hero">
+  <div class="mission-glow" aria-hidden="true"></div>
+  <div class="mission-rings" aria-hidden="true">
+    <span class="ring ring-1"></span>
+    <span class="ring ring-2"></span>
+    <span class="ring ring-3"></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="container classes-hero-inner reveal-on-scroll">
+    <h1 class="classes-message">Out of session. Stay tuned!</h1>
+  </div>
+</section>
+
+<!-- ============================= MISSION / PAY-WHAT-YOU-CAN =============================
+     Sits below the hero above, just above the footer. Built from the
+     generic .section/.section-head/.eyebrow pattern used the same way on
+     every other page, plain <p> body copy, and h3 subheadings — see the
+     "Mission / pay-what-you-can section" comment in css/style.css.
+     Content provided verbatim by A.M. Lewis. -->
+<section class="section classes-mission-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Classes</span>
+      <h2>Mission</h2>
+    </div>
+    <div class="classes-mission-copy reveal-on-scroll">
+      <p>I want to help others succeed in making their projects who, like me, couldn't afford the traditional paths into filmmaking—whether through formal education, industry connections, or conventional financing.</p>
+      <p>MAKING A GREAT FEATURE WITH NO MONEY, NO CONNECTIONS, AND NO PRIOR TRADITIONAL FILM EXPERIENCE IS POSSIBLE—but it is extremely difficult. And doing it successfully requires a very specific set of skills.</p>
+      <p>I offer pay-what-you-can classes where all are welcome, regardless of finances. I work with indie filmmakers and writers who may not have formal training to help them learn the fundamentals, develop the ability to self-teach from there, build their creative networks, and ultimately get their projects made.</p>
+      <p>I passionately believe that storytelling belongs to everyone, and it has become my vocation to help people tell their stories successfully. I don't want finances to be the barrier that keeps someone from learning.</p>
+
+      <h3>How does pay-what-you-can work?</h3>
+      <p>There is no set rate for my classes. We'll have a brief conversation to determine a price that works for your budget.</p>
+      <p>I passionately believe that storytelling belongs to everyone, and it is my vocation to help people tell their stories successfully. In my classes, I don't want finances to be the barrier that keeps someone from learning.</p>
+      <p>For reference, classes taught by film professionals with comparable experience and a similarly hands-on approach—including multiple rounds of personalized feedback and detailed script notes—often cost $150–$200 per hour (around $3,000 per course) due to demand. That's a price many aspiring and even established writers simply can't afford.</p>
+      <p>For some students, I won't charge anything at all. I will simply trust your word if you select $0.</p>
+      <p>If you think I'm a good fit to teach or mentor you and you have a genuine desire to grow creatively, you are welcome here. You will not be treated any differently because of what you can afford to pay. Everyone with a story they want to tell and a genuine desire to learn has the same opportunity here.</p>
+
+      <h3>An Honest Exchange</h3>
+      <p>That said, this model relies entirely on honesty and mutual trust. I have had people take advantage of it in the past, so I want to be transparent about what makes this model possible.</p>
+      <p>This business is my sole source of income. I have chosen to earn less than I might otherwise in order to keep this kind of instruction accessible. I personally earn less than the average schoolteacher each year and don't receive traditional employment benefits.</p>
+      <p>I genuinely love helping others bring their stories to life, and I'm grateful that I get to make a career out of that passion—but I also need to make a living.</p>
+      <p>If you're in a position to pay, I simply ask that you choose a price that honestly reflects your financial situation. Those who are able to contribute help make it possible for me to continue offering reduced-cost and free instruction to writers and filmmakers who cannot afford it.</p>
+      <p>Thank you for understanding, and thank you for trusting me with your work. I look forward to reading it and helping you bring it to life! :-)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">Ripple House</a>
+        <p>A woman's narrative production LLC bringing important stories to life
+          through entertainment—soul medicine in syntactic sugar!</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Site</h4>
+          <a href="classes.html">Classes</a>
+          <a href="about.html">About</a>
+          <a href="index.html">Home</a>
+          <a href="news.html">News</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="claymation.html">Claymation</a>
+          <a href="live-action.html">Live Action</a>
+          <a href="screenplays.html">Screenplays</a>
+          <a href="music.html">Music</a>
+          <a href="podcasts.html">Podcasts</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+19703190560">(970) 319-0560</a>
+          <a href="mailto:alewis@ripplehouse.media">alewis@ripplehouse.media</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Ripple House</span>
+      <span>Built as a static site</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
